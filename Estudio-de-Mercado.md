@@ -1,24 +1,25 @@
 # Recomendaciones y Análisis DAFO
 
 Lo recomendable para poner en marcha una actividad comercial que garantice su éxito a corto y medio plazo, es diseñar un plan de negocio viable que nos permita innovar. Y para garantizarse el éxito a largo plazo lo recomendable es innovar en alguno de los siguientes aspectos:
-1) Mejora del producto con respecto a una o varias de las siguientes líneas de innovación/investigación:
-a. Calidad
-b. Eficiencia
-c. Diseño Creativo
-2) Mejora de los procesos para obtener el producto que nos permitirá innovar:
-a. Reducción de costes
-b. Aumento de la producción
-Para diseñar un plan de negocio, lo primero que se necesita es tener una buena idea
-enfocada en alguna necesidad del mercado que se desea cubrir (filosofía LEAN StartUp[52]). En nuestro caso, la idea innovadora ya la tenemos gracias a la propuesta de Trabajo Fin de Máster que el tutor de este proyecto ha definido. En concreto, su propuesta es la de diseñar un Portal Web basado en OpenApi Specification versión 3 (OAS3) [21] integrado con SLA4OAI [27]. Aunque ya sabemos que es viable, vamos a comprobarlo respondiendo a una serie de preguntas que determinará si seguimos analizando con más profundidad nuestra idea:
-1) DEFINIR EL PERFIL DEL CLIENTE TIPO. Después del estudio del arte que se ha realizado anteriormente, nos damos cuenta de que los directorios que intentan resumir las API de cualquier servicio RESTFul está pensado para desarrolladores que finalmente necesitan utilizar dichas API para integrarlo en algún proyecto, o bien simplemente necesitan inspiración antes de abordar un proyecto más complejo. Además de los usuarios o clientes que tengan interés en utilizar el estándar OAS como forma de representar un servicio RESTFul, también se espera que le sea útil a los usuarios que necesitan adaptar/modificar un servicio OAS existente en el Portal y utilizarlo posteriormente. Por tanto, se espera que el Portal Web tenga definido tres perfiles de clientes o segmentos de mercados:
-a. Primer perfil: Los interesados de que exista de forma centralizada un directorio de libre acceso con diferentes ejemplos correctos de la especificación OAS3. Un ejemplo de este segmento son las personas que quieran tener ejemplos en que basarse para realizar su propio OAS.
-b. Segundo perfil: Los que estén interesados en publicar un OAS para que pueda mostrarse a todo el mundo interesado.
-c. Tercer perfil: Como he indicado anteriormente, lo interesados en modificar algún OAS existente para utilizarlo después.
-d. Cuarto perfil: Interesados en visualizar la información relacionada con el Nivel de Acuerdo de Servicio (SLA) que cualquier OAS pueda tener relacionada.
-2) DEFINIR CLARAMENTE EL PRODUCTO. El portal web deberá ser un directorio de ficheros OAS validados sobre la especificación OAS3. La principal funcionalidad será:
-a. Crear, Modificar, Buscar y Borrar ficheros OAS3 (conocido como CRUD de operaciones).
-b. Permitir la autenticación de los usuarios antes de poder Crear, Modificar o Borrar sus propios OAS.
-c. Extender el Portal Web para que pueda integrar la extensión SLA4OAI en la especificación OAS y su información pueda ser fácil y clara de consultar.
+1. Mejora del producto con respecto a una o varias de las siguientes líneas de innovación/investigación:
+> * Calidad
+> * Eficiencia
+> * Diseño Creativo
+
+2. Mejora de los procesos para obtener el producto que nos permitirá innovar:
+> * Reducción de costes
+> * Aumento de la producción
+
+Para diseñar un plan de negocio, lo primero que se necesita es tener una buena idea enfocada en alguna necesidad del mercado que se desea cubrir (filosofía LEAN StartUp[52]). En nuestro caso, la idea innovadora ya la tenemos gracias a la propuesta de Trabajo Fin de Máster que el tutor de este proyecto ha definido. En concreto, su propuesta es la de diseñar un Portal Web basado en OpenApi Specification versión 3 (OAS3) [21] integrado con SLA4OAI [27]. Aunque ya sabemos que es viable, vamos a comprobarlo respondiendo a una serie de preguntas que determinará si seguimos analizando con más profundidad nuestra idea:
+1. DEFINIR EL PERFIL DEL CLIENTE TIPO. Después del estudio del arte que se ha realizado anteriormente, nos damos cuenta de que los directorios que intentan resumir las API de cualquier servicio RESTFul está pensado para desarrolladores que finalmente necesitan utilizar dichas API para integrarlo en algún proyecto, o bien simplemente necesitan inspiración antes de abordar un proyecto más complejo. Además de los usuarios o clientes que tengan interés en utilizar el estándar OAS como forma de representar un servicio RESTFul, también se espera que le sea útil a los usuarios que necesitan adaptar/modificar un servicio OAS existente en el Portal y utilizarlo posteriormente. Por tanto, se espera que el Portal Web tenga definido tres perfiles de clientes o segmentos de mercados:
+> * Primer perfil: Los interesados de que exista de forma centralizada un directorio de libre acceso con diferentes ejemplos correctos de la especificación OAS3. Un ejemplo de este segmento son las personas que quieran tener ejemplos en que basarse para realizar su propio OAS.
+> * Segundo perfil: Los que estén interesados en publicar un OAS para que pueda mostrarse a todo el mundo interesado.
+> * Tercer perfil: Como he indicado anteriormente, lo interesados en modificar algún OAS existente para utilizarlo después.
+> * Cuarto perfil: Interesados en visualizar la información relacionada con el Nivel de Acuerdo de Servicio (SLA) que cualquier OAS pueda tener relacionada.
+2. DEFINIR CLARAMENTE EL PRODUCTO. El portal web deberá ser un directorio de ficheros OAS validados sobre la especificación OAS3. La principal funcionalidad será:
+> * Crear, Modificar, Buscar y Borrar ficheros OAS3 (conocido como CRUD de operaciones).
+> * Permitir la autenticación de los usuarios antes de poder Crear, Modificar o Borrar sus propios OAS.
+> * Extender el Portal Web para que pueda integrar la extensión SLA4OAI en la especificación OAS y su información pueda ser fácil y clara de consultar.
 3) VALORAR LAS HABILIDADES PROPIAS. La habilidad más importante que he tenido que poner en práctica ha sido la adaptación a una metodología ágil que ha puesto a prueba mis capacidades de comunicación con el tutor del proyecto. Esta metodología ágil ya la había puesto en práctica anteriormente en varios trabajos, por lo que la habilidad de adaptación no ha supuesto un gran problema para llevarla a cabo en este proyecto.
 4) VALORAR LOS RECURSOS PROPIOS. Dispongo de todos los recursos que necesito para realizar el proyecto. Los más importantes son; el tutor que valida y aconseja rápidamente todas las propuestas que necesito para desarrollar el proyecto, el acceso a SCOPUS que me permite disponer de todos los artículos de investigación que necesito, la formación específica en Dirección y Gestión de proyectos informáticos, la formación práctica recibida en las distintas tecnologías como son: NodeJS, React, Redux, los conocimientos adquiridos en el diseño de Servicios RESTFul y el despliegue en la Nube.
 Si tenemos en cuenta todas las respuestas anteriores enfocas a la idea inicial del proyecto podemos afirmar que el proyecto es viable y, por tanto, podemos seguir con nuestro estudio de mercado. Los obstáculos que debemos tener en cuenta son: culturales, ligados a la cualificación y a la cualificación profesional, jurídicos, financieros, ligados a la intervención pública y los costes del proyecto. Existe otra forma de comprobar la viabilidad de un proyecto es por medio de un análisis DAFO (Debilidades, Amenazas, Fortalezas, Oportunidades). El análisis DAFO divide sus características en dos tipos: interno y externo. A continuación se detallarán las dos:
