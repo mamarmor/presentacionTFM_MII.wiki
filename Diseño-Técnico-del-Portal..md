@@ -38,3 +38,5 @@ El paquete “src/serverFiles/apiWsExpressForMongoDB”. Contiene el microservic
 
 ![Especificación del método POST de la ruta "/oas" del microservicio](https://user-images.githubusercontent.com/66137148/135255901-5535d7f4-1ebe-4886-a5dc-bef00e5720ab.png)
 
+![Especificación del método PUT de la ruta "/oas/:idOAS" del microservicio](https://user-images.githubusercontent.com/66137148/135256319-d710252a-0e75-4c08-9031-33a3f668ab25.png)
+
